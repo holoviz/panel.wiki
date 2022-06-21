@@ -1,9 +1,9 @@
+- datetime_picker
+- plotly
+- quill
 - card
 - accordion
-- datetime_picker
 - location
-- quill
 - reactivehtml:
   - @philippjfr to start
-- plotly
 - tabulator [@maximlt]
