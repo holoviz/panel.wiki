@@ -3,6 +3,7 @@
 - datetime_picker
 - location
 - quill
-- reactivehtml
+- reactivehtml:
+  - @philippjfr to start
 - plotly
 - tabulator [@maximlt]
