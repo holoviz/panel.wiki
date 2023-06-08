@@ -1,0 +1,1 @@
+A collaborative document to coordinate our priorities for Panel post-1.0 release.
