@@ -24,3 +24,16 @@ A collaborative document to coordinate our priorities for Panel post-1.0 release
 - Complete the docs overhaul with a better documentation of the component gallery and a better API documentation
 - Develop an advanced tutorial
 - Fix (e.g. selections) and improve (e.g. add new rows) the Tabulator widget
+
+## Andrew
+
+### Chat and LLM interfaces
+
+- Fully polished and full-featured Chat interface for interacting with LLMs
+- Applicable examples
+- Blog post
+
+### User Getting Started Experience
+- Panel cheat sheet
+- Panel best practices
+- Replit template
